@@ -1,0 +1,25 @@
+{
+  "name": "aqa-ts-playwright-course",
+  "version": "1.0.0",
+  "description": "\"# AQA TypeScript + Playwright Course\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Animatedsan/aqa-ts-playwright-course.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Animatedsan/aqa-ts-playwright-course/issues"
+  },
+  "homepage": "https://github.com/Animatedsan/aqa-ts-playwright-course#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
